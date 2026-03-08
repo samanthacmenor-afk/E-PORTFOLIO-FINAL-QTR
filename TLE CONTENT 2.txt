@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>TLE SCHOOL EVENTS</title>
+<style>
+body{background-image:url('https://t4.ftcdn.net/jpg/07/30/79/87/360_F_730798797_VPXxBMbiFxTKI9JJvfw77PSoCDU2YTa2.jpg');background-size:cover;background-repeat:no-repeat;background-attachment:fixed;font-family:"Lucida Console";text-align:center;margin:0;padding-top:120px}
+nav{background-color:white;padding:15px 0;box-shadow:0 2px 6px rgba(0,0,0,0.1);position:fixed;top:0;left:0;width:100%;z-index:10;text-align:center}
+nav a{margin:0 15px;text-decoration:none;color:#329FEC;font-weight:bold}
+.content{max-width:800px;margin:40px auto;background-color:rgba(255,255,255,0.9);padding:30px;border-radius:15px;box-shadow:0 2px 6px rgba(0,0,0,0.2);text-align:left}
+img{width:100%;max-width:700px;border-radius:10px;margin:10px 0}
+h2{color:#329FEC;text-align:center}
+h1.bruh{background-color:#fff;padding:10px;border-radius:10px;font-family:"Lucida Console",monospace;font-size:26px;color:#333;text-align:center;line-height:1.6;box-shadow:0 2px 6px rgba(0,0,0,0.1);max-width:600px;margin:20px auto}
+p{color:#333;font-size:14px;line-height:1.6}
+ul{color:#333;font-size:14px;line-height:1.6}
+</style>
+</head>
+
+<body>
+<nav>
+<a href="TLE-ICT CONTENT.html">TLE CONTENT</a>
+<a href="AP-CONTENT.html">AP CONTENT</a>
+<a href="EPORT.html">HOME</a>
+</nav>
+
+
+<h1 class="bruh" id="home">SECOND QUARTER EVENTS</h1>
+
+<div class="content">
+<h2>📘 SCIENCE MONTH OPENING</h2>
+
+<video width="100%" controls poster="SCIMONTH.jpg">
+    <source src="alli.mp4" type="video/mp4">
+    <source src="alli.webm" type="video/webm">
+  </video>
+  <p><b>Description:</b>Snippet of research defense!!</p>
+<img src="peak.jpg" alt="SCIMONTH Screenshot">
+<p><b>Description:</b> The Science Month Opening celebrated creativity and innovation through different science projects. It encouraged students to explore scientific ideas in fun and creative ways while showing how science connects to real life. The event inspired me to think outside the box and appreciate how science shapes the world around us.</p>
+
+<h3>Reflection Questions:</h3>
+<ul>
+<li><b>What is the most important thing I learned from the event?</b><br>I learned that science can be fun and creative, not just about experiments and formulas. It helps us understand how things work in everyday life.</li><br>
+<li><b>How can I apply what I learned in real-life situations?</b><br>I can apply it by being more curious and observant about how things around me work, like simple machines or nature’s patterns.</li><br>
+<li><b>Did I actively participate in the event? How?</b><br>Yes, I helped in preparing our group’s science project and assisted in setting up the exhibits.</li><br>
+<li><b>If I were to teach this topic/subject to a classmate, how would I explain it?</b><br>I’d tell them that science is about exploring and finding answers through creativity and teamwork.</li><br>
+<li><b>Why is it important to have an event for each subject?</b><br>Because it helps students experience the subject in a more enjoyable and memorable way instead of just reading about it.</li>
+</ul>
+</div>
+
+<div class="content">
+  <h2>💻 TEACHERS DAY VIDEOS</h2>
+  <img src="love.jpg" alt="teachers day">
+  <video width="100%" controls poster="TCHR.jpg">
+    <source src="DERANGED.mp4" type="video/mp4">
+    <source src="DERANGED.webm" type="video/webm">
+  </video>
+  <p><b>Description:</b> Short video of Josh dancing for Teachers’ Day!</p>
+
+<h3>Reflection Questions:</h3>
+<ul>
+<li><b>What is the most important thing I learned from the event?</b><br>I learned how valuable teachers are and how much effort they give for us every day.</li><br>
+<li><b>How can I apply what I learned in real-life situations?</b><br>I can start appreciating and thanking my teachers more often, even through small gestures.</li><br>
+<li><b>Did I actively participate in the event? How?</b><br>Yes, I joined the presentations and helped prepare decorations for our classroom celebration.</li><br>
+<li><b>If I were to teach this topic/subject to a classmate, how would I explain it?</b><br>I’d say that Teachers’ Day is a time to show our gratitude and remind ourselves how teachers guide us in life.</li><br>
+<li><b>Why is it important to have an event for each subject?</b><br>It reminds us that learning isn’t only inside the classroom—it’s also about values, appreciation, and respect.</li>
+</ul>
+</div>
+
+<div class="content">
+<h2>💃 DANCESPORT INTRAMURALS 2025</h2>
+<img src="SPORT.jpg" alt="DANCESPORT">
+<img src="ala.jpg" alt="DANCESPORT">
+<p><b>Description:</b> The Dancesport competition was one of the most exciting events of the Intramurals. Participants showed their talent, energy, and teamwork through dance. It was fun to see everyone cheering and supporting their teams. This event showed how sports and art can come together to build confidence and school spirit.</p>
+
+
+<a href="https://www.facebook.com/share/v/1CS4SsftyP/" target="_blank">DANCESPORT VIDEO</a>
+
+<h3>Reflection Questions:</h3>
+<ul>
+<li><b>What is the most important thing I learned from the event?</b><br>I learned that dancing is not just about moves—it’s about confidence, coordination, and teamwork.</li><br>
+<li><b>How can I apply what I learned in real-life situations?</b><br>I can apply it by being more confident when performing or speaking in front of people.</li><br>
+<li><b>Did I actively participate in the event? How?</b><br>Yes, I practiced with my classmates and supported our team during the competition.</li><br>
+<li><b>If I were to teach this topic/subject to a classmate, how would I explain it?</b><br>I’d explain that dancesport teaches discipline and teamwork while keeping things fun and energetic.</li><br>
+<li><b>Why is it important to have an event for each subject?</b><br>It helps us discover different talents and express ourselves in new ways.</li>
+</ul>
+</div>
+
+<div class="content">
+<h2>🎯 INTRAMURALS 2025</h2>
+<video width="100%" controls poster="INTRAMS.jpg">
+    <source src="alger.mp4" type="video/mp4">
+    <source src="alger.webm" type="video/webm">
+  </video>
+
+<img src="jojo.jpg" alt="INTRAMS!!">
+<p><b>Description:</b> The Intramurals brought the whole school together through friendly competition. Different teams competed in various sports and activities that built teamwork and sportsmanship. It was a time full of energy, fun, and unity. I learned that winning isn’t everything — what matters most is teamwork and enjoying the experience.</p>
+
+<h3>Reflection Questions:</h3>
+<ul>
+<li><b>What is the most important thing I learned from the event?</b><br>I learned the importance of teamwork, sportsmanship, and giving your best even when you lose.</li><br>
+<li><b>How can I apply what I learned in real-life situations?</b><br>I can apply it by cooperating better with others during group work and respecting everyone’s effort.</li><br>
+<li><b>Did I actively participate in the event? How?</b><br>Yes, I joined in cheering for our team and helped in organizing some of the activities.</li><br>
+<li><b>If I were to teach this topic/subject to a classmate, how would I explain it?</b><br>I’d tell them that sports events are not just for fun—they teach discipline and respect for others.</li><br>
+<li><b>Why is it important to have an event for each subject?</b><br>Because it allows students to experience teamwork and learn lessons that can’t always be taught in class.</li>
+</ul>
+</div>
+
+<div class="content">
+<h2>🏆 CLUSTER MEET 2025</h2>
+<img src="CLUSTER MEET.jpg" alt="CLUSTER MEET">
+<img src="stupidity.jpg" alt="CLUSTER MEET">
+<p><b>Description:</b> The Cluster Meet was a bigger event that gathered schools from different areas to compete and showcase their talents. It was inspiring to see so many skilled and confident participants. The event motivated me to keep improving and to take pride in representing my school.<br>
+
+<a href="https://www.facebook.com/share/v/19pitR2nGR/" target="_blank">CLUSTER MEET VIDEO</a>
+
+<h3>Reflection Questions:</h3>
+<ul>
+<li><b>What is the most important thing I learned from the event?</b><br>I learned that success comes from effort and practice, and that representing your school is both an honor and a responsibility.</li><br>
+<li><b>How can I apply what I learned in real-life situations?</b><br>I can apply it by always striving to do my best and preparing well for any challenge.</li><br>
+<li><b>Did I actively participate in the event? How?</b><br>Yes, I supported our participants, helped with logistics, and cheered for our school’s team.</li><br>
+<li><b>If I were to teach this topic/subject to a classmate, how would I explain it?</b><br>I’d explain that the Cluster Meet encourages friendly competition and helps build school pride.</li><br>
+<li><b>Why is it important to have an event for each subject?</b><br>It motivates students to work hard and showcase their talents, while learning values like teamwork and perseverance.</li>
+</ul>
+</div>
+<div class="content">
+<h2>📘 Buwan ng Wika and ASEAN MONTH</h2>
+
+  <img src="fil.jpg" alt="Fil month">
+  <img src="deb.jpg" alt="Fil month">
+<p><b>Description:</b> The Filipino and Asean month awarding gives the deserved recognition and pride the hardworking and proud students deserve for their competitions!</p>
+
+<a href="https://www.facebook.com/share/p/16QKv4SgPs/" target="_blank">ASEAN DEBATE VIDEO</a>
+
+
+<h3>Reflection Questions:</h3>
+ <li><b>What is the most important thing I learned from the event?</b><br>
+    I learned the importance of appreciating our culture and identity as Filipinos, as well as understanding and respecting the diversity of ASEAN countries.</li>
+
+    <li><b>How can I apply what I learned in real-life situations?</b><br>
+    I can apply it by promoting Filipino values, respecting other cultures, and participating in school activities that showcase unity and cooperation.</li>
+
+    <li><b>Did I actively participate in the event? How?</b><br>
+    Yes, I joined in the program preparation, supported my classmates during their performances, and proudly represented our section.</li>
+
+    <li><b>If I were to teach this topic/subject to a classmate, how would I explain it?</b><br>
+    I’d explain that Filipino and ASEAN Month is a celebration of our culture and unity — it reminds us that even though ASEAN countries are different, we share a common goal of peace and progress.</li>
+
+    <li><b>Why is it important to have an event for Filipino and ASEAN Month?</b><br>
+    Because it strengthens our national identity, promotes cultural awareness, and encourages students to value both our heritage and our connection with other nations.</li>
+  </ul>
+</div>
+
+
+
+
+</body>
+</html>
